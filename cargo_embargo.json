@@ -1,4 +1,9 @@
 {
+  "package": {
+    "googletest": {
+      "license_text": "LICENSE"
+    }
+  },
   "module_name_overrides": {
     "libgoogletest": "libgoogletest_rust"
   },
