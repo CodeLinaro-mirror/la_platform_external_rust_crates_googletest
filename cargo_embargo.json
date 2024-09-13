@@ -1,6 +1,0 @@
-{
-  "module_name_overrides": {
-    "libgoogletest": "libgoogletest_rust"
-  },
-  "run_cargo": false
-}
